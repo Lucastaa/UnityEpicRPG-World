@@ -19,7 +19,7 @@ public class KillEnemyQuestStep : QuestStep
     {
         enemiesKilled++;
 
-        string progress = $"Quest progress: {enemiesKilled}/{enemiesToKill}";
+        string progress = $"Quest progress: {enemiesKilled}/{enemiesToKill}. [Code: 02]";
 
         QuestUI.instance.ShowQuestNotification(progress);
         Debug.Log(progress);

@@ -15,7 +15,7 @@ public abstract class QuestStep : MonoBehaviour
             isFinished = true;
             GameEventsManager.instance.questEvents.AdvanceQuest(questId);
 
-            Debug.Log("Quest finished: Starting to destroy");
+            Debug.Log("Quest finished: Starting to destroy. [Code: 03]");
             Destroy(this.gameObject);
         }
     }

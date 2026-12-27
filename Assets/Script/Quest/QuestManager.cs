@@ -133,7 +133,7 @@ public class QuestManager : MonoBehaviour
     }
     private Quest GetQuestById(string id)
     {
-        Debug.Log($"Quest {id}");
+        Debug.Log($"Doing Quest: {id}. [Code:01]");
         Quest quest = questMap[id];
         if (quest == null)
         {

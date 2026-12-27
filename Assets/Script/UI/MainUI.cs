@@ -10,7 +10,7 @@ public class MainUI : MonoBehaviour
     public GameObject _mainMenuFirst;
     public GameObject _settingsMenuFirst;
     [Header("--------- Audio Sources ---------")]
-    public AudioManager aaudio;
+    public AudioManager audio;
     [Header("--------- Master Sound ---------")]
     public GameObject soundOn;
     public GameObject soundOff;
@@ -24,6 +24,7 @@ public class MainUI : MonoBehaviour
     public GameObject pause;
     public GameObject resume;
     public GameObject settingPanel;
+    public GameObject tutorialPanel;
 
     [Header("--------- Player Stop ---------")]
     public Bandit _playerMove;
@@ -86,17 +87,17 @@ public class MainUI : MonoBehaviour
     }
     public void MusicToggle()
     {
-        if (aaudio != null && aaudio.musicSource != null && musicObjOn != null && musicObjOff != null)
+        if (audio != null && audio.musicSource != null && musicObjOn != null && musicObjOff != null)
         {
-            if (aaudio.musicSource.isPlaying)
+            if (audio.musicSource.isPlaying)
             {
-                aaudio.musicSource.Pause();
+                audio.musicSource.Pause();
                 musicObjOff.SetActive(true);
                 musicObjOn.SetActive(false);
             }
             else
             {
-                aaudio.musicSource.Play();
+                audio.musicSource.Play();
                 musicObjOff.SetActive(false);
                 musicObjOn.SetActive(true);
             }
@@ -142,6 +143,21 @@ public class MainUI : MonoBehaviour
                 soundOn.SetActive(true);
                 soundOff.SetActive(false);
                 AudioListener.volume = 1f;
+            }
+        }
+    }
+
+    public void TutorialToggle()
+    {
+        if (tutorialPanel != null)
+        {
+            if (tutorialPanel.activeSelf)
+            {
+                tutorialPanel.SetActive(false);
+            }
+            else
+            {
+                tutorialPanel.SetActive(true);
             }
         }
     }

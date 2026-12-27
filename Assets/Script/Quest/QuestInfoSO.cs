@@ -1,25 +1,35 @@
 using UnityEngine;
 
-[CreateAssetMenu(fileName = "QuestInfoSO", menuName = "ScriptableObjects/QuestInfoSO", order = 1)]
-public class QuestInfoSO : ScriptableObject
+[CreateAssetMenu(fileName = "ThongTinNhiemVuSO", menuName = "ScriptableObjects/ThongTinNhiemVuSO", order = 1)]
+// Tạo một asset menu
+public class ThongTinNhiemVuSO : ScriptableObject
 {
+// Sửa tên lại thành thông tin nhiệm vụ scriptable object
     [field: SerializeField] public string id { get; private set; }
+	// mã
 
-    [Header("General")]
-    public string displayName;
+    [Header("Tổng quát")]
+    public string tenHienThi;
+	// đổi displayName
 
-    [Header("Requirement")]
-    public int levelRequirement;
-    public QuestInfoSO[] questPrerequisites;
+    [Header("Yêu cầu cần thiết")]
+    public int capdoCanThiet;
+	// đổi levelRequirement
+    public ThongTinNhiemVuSO[] questPrerequisites;
+	// Cần đổi questPrerequisites
 
-    [Header("Steps")]
-    public GameObject[] questStepPrefabs;
+    [Header("Các bước")]
+    public GameObject[] cacBuocNvPrefabs;
+	// Cần đổi questStepPrefabs
+	
 
-    [Header("Rewards")]
-    public int goldReward;
-    public int experienceReward;
+    [Header("Phần thưởng")]
+    public int thuongVang;
+	// goldReward
+    public int thuongKinhNghiem;
+	// experienceReward
     
-    // ensure the id is always the same as the name of the scriptable object
+	// chắc chắn rằng id luôn giống tên của scriptable object
     private void OnValidate()
     {
     #if UNITY_EDITOR
