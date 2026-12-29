@@ -2,10 +2,10 @@ using UnityEngine;
 
 public class Quest
 {
-    public QuestInfoSO info;
+    public ThongTinNhiemVuSO info;
     public QuestState state;
     private int currentQuestStepIndex;
-    public Quest(QuestInfoSO questInfo)
+    public Quest(ThongTinNhiemVuSO questInfo)
     {
         this.info = questInfo;
         this.state = QuestState.REQUIREMENTS_NOT_MET;
@@ -17,7 +17,7 @@ public class Quest
     }
     public bool CurrentStepExists()
     {
-        return (currentQuestStepIndex < info.questStepPrefabs.Length);
+        return (currentQuestStepIndex < info.cacBuocNvPrefabs.Length);
     }
     public void InstantiateCurrentQuestStep(Transform parentTransform)
     {
@@ -34,7 +34,7 @@ public class Quest
         GameObject questStepPrefab = null;
         if (CurrentStepExists())
         {
-            questStepPrefab = info.questStepPrefabs[currentQuestStepIndex];
+            questStepPrefab = info.cacBuocNvPrefabs[currentQuestStepIndex];
         }
         else
         {

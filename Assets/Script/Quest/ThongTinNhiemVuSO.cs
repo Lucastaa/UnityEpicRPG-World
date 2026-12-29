@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.Serialization;
 
 [CreateAssetMenu(fileName = "ThongTinNhiemVuSO", menuName = "ScriptableObjects/ThongTinNhiemVuSO", order = 1)]
 // Tạo một asset menu
@@ -9,24 +10,24 @@ public class ThongTinNhiemVuSO : ScriptableObject
 	// mã
 
     [Header("Tổng quát")]
-    public string tenHienThi;
+    [FormerlySerializedAs("displayName")] public string tenHienThi;
 	// đổi displayName
 
     [Header("Yêu cầu cần thiết")]
-    public int capdoCanThiet;
+    [FormerlySerializedAs("levelRequirement")] public int capdoCanThiet;
 	// đổi levelRequirement
     public ThongTinNhiemVuSO[] questPrerequisites;
 	// Cần đổi questPrerequisites
 
     [Header("Các bước")]
-    public GameObject[] cacBuocNvPrefabs;
+    [FormerlySerializedAs("questStepPrefabs")] public GameObject[] cacBuocNvPrefabs;
 	// Cần đổi questStepPrefabs
 	
 
     [Header("Phần thưởng")]
-    public int thuongVang;
+    [FormerlySerializedAs("goldReward")] public int thuongVang;
 	// goldReward
-    public int thuongKinhNghiem;
+    [FormerlySerializedAs("experienceReward")] public int thuongKinhNghiem;
 	// experienceReward
     
 	// chắc chắn rằng id luôn giống tên của scriptable object
