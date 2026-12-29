@@ -506,7 +506,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::QuestPoint
   questInfoForPoint: {fileID: 11400000, guid: db8289b2a21665248967cffa5677a9d3, type: 2}
   startPoint: 1
-  finishPoint: 0
+  finishPoint: 1
 --- !u!1 &2898904048533890265
 GameObject:
   m_ObjectHideFlags: 0
