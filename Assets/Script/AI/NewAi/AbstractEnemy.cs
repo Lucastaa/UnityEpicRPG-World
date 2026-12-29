@@ -39,6 +39,11 @@ public abstract class AbstractEnemy : MonoBehaviour, IGetHealthSystem
     protected HealthSystem healthSystem;
 
     /// <summary>
+    /// True once death was handled, so hits on the body do not count as more kills.
+    /// </summary>
+    private bool deathHandled = false;
+
+    /// <summary>
     /// Initializes components and health system.
     /// </summary>
     protected virtual void Awake()
@@ -122,6 +127,9 @@ public abstract class AbstractEnemy : MonoBehaviour, IGetHealthSystem
     /// </summary>
     public virtual void HealthSystem_OnDead(object sender, System.EventArgs e)
     {
+        if (deathHandled) return;
+        deathHandled = true;
+
         Animator a = GetAnimator();
         if (a != null)
             a.SetBool("Dead", true);
