@@ -101,6 +101,7 @@ public class QuestManager : MonoBehaviour
         else
         {
             ChangeQuestState(quest.info.id, QuestState.CAN_FINISH);
+            QuestUI.instance.ShowQuestNotification("Quay lại gã bán hàng để trả nhiệm vụ");
         }
     }
     private void FinishQuest(string id)
@@ -114,6 +115,11 @@ public class QuestManager : MonoBehaviour
         int expReward = quest.info.thuongKinhNghiem;
 
         GameManager.instance.GetExp(expReward);
+
+        int thuongVang = quest.info.thuongVang;
+        GameManager.instance.NhanVang(thuongVang);
+
+        QuestUI.instance.ShowQuestNotification($"Nhận {thuongVang} vàng, {expReward} kinh nghiệm");
     }
 
     private Dictionary<string, Quest> CreateQuestMap()

@@ -14,6 +14,7 @@ public class GameManager : MonoBehaviour
     public int level;
     public int kill;
     public int exp;
+    public int vang;
     public int[] nextExp = { 3, 5, 10, 100, 150, 210, 280, 360, 450, 600 };
     
     void Awake()
@@ -26,6 +27,10 @@ public class GameManager : MonoBehaviour
         GetExp(1);
 
         OnEnemyKilled?.Invoke();
+    }
+    public void NhanVang(int soLuong)
+    {
+        vang += soLuong;
     }
     public void GetExp(int amount)
     {
