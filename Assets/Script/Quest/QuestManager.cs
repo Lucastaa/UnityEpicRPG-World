@@ -52,13 +52,13 @@ public class QuestManager : MonoBehaviour
         bool meetsRequirements = true;
 
         // check player level requirements
-        if (currentPlayerLevel < quest.info.levelRequirement)
+        if (currentPlayerLevel < quest.info.capdoCanThiet)
         {
             meetsRequirements = false;
         }
 
         // check quest prerequisites for completion
-        foreach (QuestInfoSO prerequisiteQuestInfo in quest.info.questPrerequisites)
+        foreach (ThongTinNhiemVuSO prerequisiteQuestInfo in quest.info.questPrerequisites)
         {
             if (GetQuestById(prerequisiteQuestInfo.id).state != QuestState.FINISHED)
             {
@@ -111,17 +111,17 @@ public class QuestManager : MonoBehaviour
     }
     private void ClaimRewards(Quest quest)
     {
-        int expReward = quest.info.experienceReward;
+        int expReward = quest.info.thuongKinhNghiem;
 
         GameManager.instance.GetExp(expReward);
     }
 
     private Dictionary<string, Quest> CreateQuestMap()
     {
-        QuestInfoSO[] allQuests = Resources.LoadAll<QuestInfoSO>("Quests");
+        ThongTinNhiemVuSO[] allQuests = Resources.LoadAll<ThongTinNhiemVuSO>("Quests");
 
         Dictionary<string, Quest> idToQuestMap = new Dictionary<string, Quest>();
-        foreach (QuestInfoSO questInfo in allQuests)
+        foreach (ThongTinNhiemVuSO questInfo in allQuests)
         {
             if (idToQuestMap.ContainsKey(questInfo.id))
             {

@@ -4,7 +4,7 @@ using UnityEngine;
 public class QuestPoint : MonoBehaviour
 {
     [Header("Quest")]
-    [SerializeField] private QuestInfoSO questInfoForPoint;
+    [SerializeField] private ThongTinNhiemVuSO questInfoForPoint;
 
     [Header("Config")]
     [SerializeField] private bool startPoint = true;

@@ -11,12 +11,12 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 7cc8e8da7b297f7419a72c4e4d942b39, type: 3}
   m_Name: KillEnemyQuestStep
-  m_EditorClassIdentifier: Assembly-CSharp::QuestInfoSO
+  m_EditorClassIdentifier: Assembly-CSharp::ThongTinNhiemVuSO
   <id>k__BackingField: KillEnemyQuestStep
-  displayName: Kill the require enemy!
-  levelRequirement: 0
+  tenHienThi: Kill the require enemy!
+  capdoCanThiet: 0
   questPrerequisites: []
-  questStepPrefabs:
+  cacBuocNvPrefabs:
   - {fileID: 761014310689837188, guid: d7f8cc54c56bbc7449a5ebc82b958b4a, type: 3}
-  goldReward: 50
-  experienceReward: 250
+  thuongVang: 50
+  thuongKinhNghiem: 250
