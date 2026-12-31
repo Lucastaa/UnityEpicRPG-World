@@ -244,6 +244,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Fire Bolt purple
       objectReference: {fileID: 0}
+    - target: {fileID: 1865959790761470052, guid: e3f65fadf19c46440beb64e28245da4b, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
     - target: {fileID: 6227487411916022651, guid: e3f65fadf19c46440beb64e28245da4b, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.8
@@ -5229,6 +5233,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Fire bolt blue
       objectReference: {fileID: 0}
+    - target: {fileID: 1865959790761470052, guid: a257a1e44454adb42bf52db5480bf177, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
     - target: {fileID: 6227487411916022651, guid: a257a1e44454adb42bf52db5480bf177, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.8
@@ -5286,6 +5294,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Fire bolt ethereal
       objectReference: {fileID: 0}
+    - target: {fileID: 1865959790761470052, guid: e202906fd74bb914999696b558fb043b, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
     - target: {fileID: 6227487411916022651, guid: e202906fd74bb914999696b558fb043b, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.8
@@ -5343,6 +5355,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Fire bolt Green
       objectReference: {fileID: 0}
+    - target: {fileID: 1865959790761470052, guid: da0d45a3f248c0d4fbd37323f2a57208, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
     - target: {fileID: 6227487411916022651, guid: da0d45a3f248c0d4fbd37323f2a57208, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.8
@@ -5513,6 +5529,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Fire Bolt base
       objectReference: {fileID: 0}
+    - target: {fileID: 1865959790761470052, guid: 8a3b8bc75e23216458775f4da16eaba5, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
     - target: {fileID: 6227487411916022651, guid: 8a3b8bc75e23216458775f4da16eaba5, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.8

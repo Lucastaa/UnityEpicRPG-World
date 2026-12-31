@@ -4942,6 +4942,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1094605639279140827, guid: 36a7ffcf00d7ac64991af290ea37f41e, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
     - target: {fileID: 3080989013282627314, guid: 36a7ffcf00d7ac64991af290ea37f41e, type: 3}
       propertyPath: player
       value: 

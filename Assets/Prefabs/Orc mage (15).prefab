@@ -415,6 +415,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 305a15a7889fa9245b4042a15934f71d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAi
+  isMage: 0
   player: {fileID: 0}
   detectRange: 5
   loseRange: 8

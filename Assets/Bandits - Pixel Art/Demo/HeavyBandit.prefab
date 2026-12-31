@@ -86,7 +86,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 4294967295
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -233,15 +233,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BossWarrior
   moveSpeed: 3
-  meleeHitBox: {fileID: 0}
-  attackCooldown: 2
-  attackRange: 1
-  skillCooldown: 2
-  projectilePrefab: {fileID: 0}
-  firePoint: {fileID: 0}
-  player: {fileID: 0}
-  phase: 1
-  maxHealthPhase2: 50
+  model: {fileID: 0}
+  phase: {fileID: 0}
+  combat: {fileID: 0}
 --- !u!1 &6187503307599913709
 GameObject:
   m_ObjectHideFlags: 0

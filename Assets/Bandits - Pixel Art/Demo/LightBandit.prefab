@@ -88,7 +88,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 4294967295
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -229,6 +229,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Bandit
   inputVec: {x: 0, y: 0}
   m_animator: {fileID: 95346456782871180}
+  isDead: 0
   m_speed: 4
   m_combatIdle: 0
 --- !u!114 &8513949551651293432
