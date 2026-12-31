@@ -13,6 +13,7 @@ public class BossWarrior : AbstractEnemy
         Debug.Log("[BossWarrior] (4.1) Awake called.");
 
         phase.healthSystem = GetHealthSystem();
+        phase.combat = combat;
         combat.player = GameObject.FindWithTag("Player").transform;
 
         Debug.Log("[BossWarrior] (4.2) Linked components.");
@@ -24,7 +25,6 @@ public class BossWarrior : AbstractEnemy
     public override void Attack(Vector2 pos, float range)
     {
         // NOTE (4.3): Chỉ điều phối sang CombatController
-        Debug.Log("[BossWarrior] (4.3) Attack() call forwarded to CombatController.");
         combat.Attack();
     }
     public override void PlaySkillEffect(Vector2 targetPos)

@@ -20,7 +20,7 @@ public class PlayerModel
     }
     public void TakeDamage(int damage)
     {
-        Health.Damage(40);
+        Health.Damage(damage);
     }
     private void HandleDeath(object sender, EventArgs e)
     {

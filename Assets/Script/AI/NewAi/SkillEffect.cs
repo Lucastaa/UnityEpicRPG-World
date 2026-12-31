@@ -9,6 +9,9 @@ public class SkillEffect : MonoBehaviour
     private SpriteRenderer sr;
     private BoxCollider2D hitBox;
     [HideInInspector] public Transform target;
+    // 0 = chi hien hieu ung, khong tru mau
+    [HideInInspector] public float damageMultiplier = 0f;
+    private bool hasHit = false;
     public void EnableDamage() => canDamage = true;
     public void DisableDamage() => canDamage = false;
     private void Awake()
@@ -21,6 +24,22 @@ public class SkillEffect : MonoBehaviour
         if (target != null)
         {
             FlipX(target.position);
+            TryDamage();
+        }
+    }
+    // Moi phep chi trung mot lan, trong luc animation bat sat thuong
+    private void TryDamage()
+    {
+        if (!canDamage || hasHit || damageMultiplier <= 0f) return;
+
+        Bandit player = target.GetComponent<Bandit>();
+        Collider2D playerCollider = target.GetComponent<Collider2D>();
+        if (player == null || player.isDead || playerCollider == null) return;
+
+        if (hitBox.Distance(playerCollider).isOverlapped)
+        {
+            hasHit = true;
+            player.Damage(Mathf.RoundToInt(damage * damageMultiplier));
         }
     }
     public void SetUpSkill1HitBox()
@@ -50,14 +69,5 @@ public class SkillEffect : MonoBehaviour
     public void Start()
     {
         Destroy(gameObject, lifeTime);
-    }
-    private void OnTriggerEnter2D(Collider2D collision)
-    {   
-        // if (!canDamage) return;
-        if (collision.CompareTag("Player"))
-        {
-            // collision.GetComponent<PlayerHealth>()?.TakeDamage(damage);
-            Debug.Log("Player takes " + damage + " damage from SkillEffect.");
-        }
     }
 }

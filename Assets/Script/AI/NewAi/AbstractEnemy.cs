@@ -14,6 +14,11 @@ public abstract class AbstractEnemy : MonoBehaviour, IGetHealthSystem
     public float moveSpeed = 5f;
 
     /// <summary>
+    /// Maximum health of the enemy.
+    /// </summary>
+    [SerializeField] protected int maxHealth = 100;
+
+    /// <summary>
     /// Rigidbody2D component for physics-based movement.
     /// </summary>
     protected Rigidbody2D rb;
@@ -48,7 +53,7 @@ public abstract class AbstractEnemy : MonoBehaviour, IGetHealthSystem
         sr = GetComponent<SpriteRenderer>();
         lastPosition = rb.position;
 
-        healthSystem = new HealthSystem(100);
+        healthSystem = new HealthSystem(maxHealth);
         healthSystem.OnDead += HealthSystem_OnDead;
     }
 
@@ -88,16 +93,26 @@ public abstract class AbstractEnemy : MonoBehaviour, IGetHealthSystem
     {
         Vector2 direction = (targetPos - rb.position).normalized;
 
-        if (direction.x > 0)
+        FaceTo(targetPos);
+
+        rb.MovePosition(rb.position + direction * moveSpeed * Time.fixedDeltaTime);
+    }
+
+    /// <summary>
+    /// Turns the enemy towards a position without moving it.
+    /// </summary>
+    public void FaceTo(Vector2 targetPos)
+    {
+        float directionX = targetPos.x - rb.position.x;
+
+        if (directionX > 0)
         {
             transform.localScale = new Vector3(2.07f, 2.07f, 2.07f);
         }
-        else if (direction.x < 0)
+        else if (directionX < 0)
         {
             transform.localScale = new Vector3(-2.07f, 2.07f, 2.07f);
         }
-
-        rb.MovePosition(rb.position + direction * moveSpeed * Time.fixedDeltaTime);
     }
 
     /// <summary>

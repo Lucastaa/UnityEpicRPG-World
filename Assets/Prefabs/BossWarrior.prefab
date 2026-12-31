@@ -181,7 +181,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f88b6ff020ee2614fa6eae5e61a8997c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MeleeHitBox
-  damage: 20
+  damage: 40
   attackRange: 0.5
   playerLayer:
     serializedVersion: 2
@@ -324,6 +324,9 @@ MonoBehaviour:
   detectRange: 5
   loseRange: 8
   attackRange: 3
+  isBoss: 1
+  bossAttackStart: 1.15
+  bossAttackStop: 1.45
 --- !u!114 &6675914938116675000
 MonoBehaviour:
   m_ObjectHideFlags: 0

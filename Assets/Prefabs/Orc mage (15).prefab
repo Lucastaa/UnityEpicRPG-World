@@ -181,7 +181,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f88b6ff020ee2614fa6eae5e61a8997c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  damage: 20
+  damage: 40
   attackRange: 0.65
   playerLayer:
     serializedVersion: 2
