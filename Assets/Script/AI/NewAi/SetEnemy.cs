@@ -8,6 +8,10 @@ public class SetEnemy : AbstractEnemy
     [SerializeField] private float skillCooldown = 2f;
     [SerializeField] private GameObject projectilePrefab;
     [SerializeField] private Transform firePoint;
+    [Tooltip("0 = giu cach cu (attackRange - 1)")]
+    [SerializeField] private float meleeRange = 0f;
+    [Tooltip("0 = phep khong gay sat thuong")]
+    [SerializeField] private float skillDamageMultiplier = 0f;
 
     private Transform player;
     private float lastAttackTime = -999f;
@@ -33,7 +37,7 @@ public class SetEnemy : AbstractEnemy
         lastAttackTime = Time.time;
 
         float distance = Vector2.Distance(pos, player.position);
-        if (distance < attackRange - 1f)
+        if (distance < (meleeRange > 0f ? meleeRange : attackRange - 1f))
         {
             anim.SetTrigger("Attack2");
         }
@@ -55,11 +59,12 @@ public class SetEnemy : AbstractEnemy
         }
 
         GameObject skillFx = Instantiate(projectilePrefab, targetPos + new Vector2(0, 0.45f), Quaternion.identity);
-        SkillEffect effect = projectilePrefab.GetComponent<SkillEffect>();
+        SkillEffect effect = skillFx.GetComponent<SkillEffect>();
 
         if (effect != null)
         {
             effect.target = player;
+            effect.damageMultiplier = skillDamageMultiplier;
         }
 
         Animator fxAnim = skillFx.GetComponent<Animator>();

@@ -6,6 +6,7 @@ public class BossPhaseController : MonoBehaviour
     public BossModelController model;
     public AbstractEnemy enemy;
     public HealthSystem healthSystem;
+    [HideInInspector] public BossCombatController combat;
 
     public int phase = 1;
 
@@ -31,6 +32,10 @@ public class BossPhaseController : MonoBehaviour
 
         // NOTE (2.4): Buff speed
         enemy.moveSpeed *= 1.5f;
+
+        // NOTE (2.5): Đứng xa thì tung phép, lại gần thì chém
+        combat.EnterPhase2();
+        enemy.GetComponent<EnemyAi>().SetBossAttackRange(3f, 4.5f);
 
         Debug.Log("[PhaseController] (2.4) Entered Phase 2. Speed boosted.");
     }
