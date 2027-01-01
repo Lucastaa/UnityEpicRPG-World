@@ -14,6 +14,10 @@ public class QuestUI : MonoBehaviour
     [SerializeField] private Button cancelButton;
     [SerializeField] private Text questNotificationText;
 
+    // Hai bảng nằm trong panel: nhận nhiệm vụ và trả nhiệm vụ
+    private GameObject questBoard;
+    private GameObject claimBoard;
+
     private void Awake()
     {
         instance = this;
@@ -30,12 +34,48 @@ public class QuestUI : MonoBehaviour
             Close();
         });
 
+        SetupBoards();
         Close();
     }
+    private void SetupBoards()
+    {
+        // Tìm theo tên, nên giữ nguyên tên các object này trong scene
+        questBoard = panel.transform.Find("QuestBoard").gameObject;
+
+        Transform claim = panel.transform.Find("ClaimBoard");
+        if (claim == null)
+        {
+            Debug.LogWarning("ClaimBoard not found in quest panel, using QuestBoard to turn in quests.");
+            return;
+        }
+        claimBoard = claim.gameObject;
+
+        claim.Find("ContinueButton").GetComponent<Button>().onClick.AddListener(() =>
+        {
+            onConfirm?.Invoke();
+            Close();
+        });
+    }
+    // Bảng nhận nhiệm vụ
     public void Open(Action confirm, Action cancel = null)
+    {
+        Show(questBoard, confirm, cancel);
+    }
+    // Bảng trả nhiệm vụ
+    public void OpenClaim(Action confirm, Action cancel = null)
+    {
+        Show(claimBoard != null ? claimBoard : questBoard, confirm, cancel);
+    }
+    private void Show(GameObject board, Action confirm, Action cancel)
     {
         onConfirm = confirm;
         onCancel = cancel;
+
+        questBoard.SetActive(board == questBoard);
+        if (claimBoard != null)
+        {
+            claimBoard.SetActive(board == claimBoard);
+        }
         panel.SetActive(true);
     }
     public void Close()

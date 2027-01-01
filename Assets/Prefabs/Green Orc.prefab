@@ -66,7 +66,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7443690766775006444, guid: daf1c0c876f22494bb7b54900a5d619d, type: 3}
       propertyPath: m_Name
-      value: Orc mage (16) Variant
+      value: Green Orc
       objectReference: {fileID: 0}
     - target: {fileID: 2813277057731962319, guid: daf1c0c876f22494bb7b54900a5d619d, type: 3}
       propertyPath: isBoss

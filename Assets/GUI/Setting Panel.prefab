@@ -550,6 +550,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 788a770dccce27045ae5b930a0826f46, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MainUI
+  _mainMenuFirst: {fileID: 0}
+  _settingsMenuFirst: {fileID: 0}
   audio: {fileID: 0}
   soundOn: {fileID: 0}
   soundOff: {fileID: 0}
@@ -559,7 +561,12 @@ MonoBehaviour:
   lookOff: {fileID: 0}
   micOn: {fileID: 0}
   micOff: {fileID: 0}
+  pause: {fileID: 0}
+  resume: {fileID: 0}
   settingPanel: {fileID: 2074097508131433474}
+  tutorialPanel: {fileID: 0}
+  _playerMove: {fileID: 0}
+  _playerCombat: {fileID: 0}
 --- !u!1 &2074097508131433474
 GameObject:
   m_ObjectHideFlags: 0

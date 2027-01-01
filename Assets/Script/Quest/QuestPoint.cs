@@ -48,7 +48,7 @@ public class QuestPoint : MonoBehaviour
         }
         else if (currentQuestState.Equals(QuestState.CAN_FINISH) && finishPoint)
         {
-            QuestUI.instance.Open(
+            QuestUI.instance.OpenClaim(
                 confirm: () => GameEventsManager.instance.questEvents.FinishQuest(questId)
             );
         }
