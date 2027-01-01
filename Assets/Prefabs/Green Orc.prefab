@@ -68,6 +68,26 @@ PrefabInstance:
       propertyPath: m_Name
       value: Green Orc
       objectReference: {fileID: 0}
+    - target: {fileID: 2813277057731962319, guid: daf1c0c876f22494bb7b54900a5d619d, type: 3}
+      propertyPath: isBoss
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2813277057731962319, guid: daf1c0c876f22494bb7b54900a5d619d, type: 3}
+      propertyPath: bossAttackStart
+      value: 2.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 2813277057731962319, guid: daf1c0c876f22494bb7b54900a5d619d, type: 3}
+      propertyPath: bossAttackStop
+      value: 3.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6191535164016241592, guid: daf1c0c876f22494bb7b54900a5d619d, type: 3}
+      propertyPath: meleeRange
+      value: 1.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6191535164016241592, guid: daf1c0c876f22494bb7b54900a5d619d, type: 3}
+      propertyPath: skillDamageMultiplier
+      value: 2
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

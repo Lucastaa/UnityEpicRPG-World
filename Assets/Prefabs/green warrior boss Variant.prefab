@@ -92,6 +92,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3322926881577599623, guid: e15f19fa325e8ac42a2077095c6bf62c, type: 3}
+      propertyPath: isBoss
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3322926881577599623, guid: e15f19fa325e8ac42a2077095c6bf62c, type: 3}
+      propertyPath: bossAttackStart
+      value: 1.15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3322926881577599623, guid: e15f19fa325e8ac42a2077095c6bf62c, type: 3}
+      propertyPath: bossAttackStop
+      value: 1.45
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
